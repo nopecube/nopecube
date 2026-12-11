@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="400" viewBox="0 0 1440 400" role="img" aria-labelledby="title desc">
+  <title id="title">NOPECUBE — Built from a better question.</title>
+  <desc id="desc">Independent creative technology atelier. Research, design, and software. A gold N rests on a U-shaped rail beside the wordmark.</desc>
+  <rect width="1440" height="400" rx="16" fill="#201f1e"/>
+  <path d="M64 48H1376" stroke="#71634c" stroke-width="1"/>
+  <text x="64" y="101" fill="#d8bc80" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="7">NOPECUBE</text>
+  <text x="62" y="194" fill="#f5f0e6" font-family="Georgia, 'Times New Roman', serif" font-size="61">Built from a better question.</text>
+  <text x="64" y="251" fill="#d0ccc4" font-family="Arial, Helvetica, sans-serif" font-size="25">An independent creative technology atelier.</text>
+  <text x="64" y="337" fill="#d8bc80" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">RESEARCH</text>
+  <path d="M190 331H224" stroke="#736b5c"/>
+  <text x="246" y="337" fill="#d8bc80" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">DESIGN</text>
+  <path d="M346 331H380" stroke="#736b5c"/>
+  <text x="402" y="337" fill="#d8bc80" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">SOFTWARE</text>
+  <path d="M1152 114V220C1152 292 1286 292 1286 220V114" fill="none" stroke="#514d47" stroke-width="22" stroke-linecap="round"/>
+  <path d="M1152 114V220C1152 292 1286 292 1286 220V114" fill="none" stroke="#141413" stroke-width="14" stroke-linecap="round"/>
+  <rect x="1250" y="78" width="72" height="72" rx="17" fill="#c7a263" stroke="#e6ca91" stroke-width="2"/>
+  <path d="M1270 129V99L1302 129V99" fill="none" stroke="#30251b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 367H1376" stroke="#71634c" stroke-width="1"/>
+</svg>
