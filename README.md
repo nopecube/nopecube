@@ -8,15 +8,15 @@ We turn questions about everyday life into considered digital experiences. **Nop
 
 ## Products from the atelier
 
-| Product | The idea | Explore |
-| :--- | :--- | :--- |
-| **NOPECUBE** | A deliberate pause, a private next step, and a clear way back. | [App](https://nopecube.com/nopecube-app/) · [Physical cube](https://nopecube.com/projects/nopecube/) |
-| **DICESO** | A social dice game of targets, risk, and timing. | [diceso.com](https://diceso.com/) |
-| **MileMori** | Your life, drawn as one representative road on a real map. | [Discover MileMori](https://nopecube.com/projects/milemori/) |
-| **echOKs** | Memories left at the place they belong, with an audience you choose. | [echoks.com](https://echoks.com/en) |
-| **PickMyStop** | A fair way to choose your next stop. | [pickmystop.com](https://pickmystop.com/) |
-| **Tinytools** | Thirteen focused apps for everyday tasks. | [Browse the collection](https://nopecube.com/projects/tinytools/) |
-| **Chrome extensions** | Marketplace profit estimates and business subscription renewals. | [Explore both tools](https://nopecube.com/projects/chrome-extensions/) |
+| Product | The idea |
+| :--- | :--- |
+| [**NOPECUBE**](https://nopecube.com/nopecube-app/) | A deliberate pause and a clear way back. Also exploring a [physical desk cube](https://nopecube.com/projects/nopecube/). |
+| [**DICESO**](https://diceso.com/) | A social dice game of targets, risk, and timing. |
+| [**MileMori**](https://nopecube.com/projects/milemori/) | Your life, drawn as one representative road on a real map. |
+| [**echOKs**](https://echoks.com/en) | Memories left at the place they belong, with an audience you choose. |
+| [**PickMyStop**](https://pickmystop.com/) | A fair way to choose your next stop. |
+| [**Tinytools**](https://nopecube.com/projects/tinytools/) | Thirteen focused apps for everyday tasks. |
+| [**Chrome extensions**](https://nopecube.com/projects/chrome-extensions/) | Marketplace profit estimates and business subscription renewals. |
 
 Product pages distinguish available products, invited tests, and concepts in development. Visual studies are labelled separately from app screens.
 
