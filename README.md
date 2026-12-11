@@ -1,12 +1,12 @@
 <a href="https://nopecube.com/">
-  <img src="https://raw.githubusercontent.com/nopecube/nopecube/main/banner.svg" alt="Nopecube — Built from a better question. An independent creative technology atelier." width="100%">
+  <img src="https://raw.githubusercontent.com/nopecube/nopecube/main/banner.svg" alt="Nopecube — Built from a better question. An independent creative technology studio." width="100%">
 </a>
 
-We turn questions about everyday life into considered digital experiences. **Nopecube LLC** brings research, design, and software together, from the first idea to the product people use.
+We turn questions about everyday life into considered digital experiences. **Nopecube LLC** is an independent creative technology studio bringing research, design, and software together, from the first idea to the product people use.
 
-**[Explore the atelier](https://nopecube.com/)** &nbsp;·&nbsp; **[Read the documentation](https://github.com/nopecube/documentation)** &nbsp;·&nbsp; **[Get in touch](mailto:hello@nopecube.com)**
+**[Explore our work](https://nopecube.com/)** &nbsp;·&nbsp; **[Read the documentation](https://github.com/nopecube/documentation)** &nbsp;·&nbsp; **[Get in touch](mailto:hello@nopecube.com)**
 
-## Products from the atelier
+## Products from the studio
 
 | Product | The idea |
 | :--- | :--- |
@@ -18,7 +18,7 @@ We turn questions about everyday life into considered digital experiences. **Nop
 | [**Tinytools**](https://nopecube.com/projects/tinytools/) | Thirteen focused apps for everyday tasks. |
 | [**Chrome extensions**](https://nopecube.com/projects/chrome-extensions/) | Marketplace profit estimates and business subscription renewals. |
 
-Product pages distinguish available products, invited tests, and concepts in development. Visual studies are labelled separately from app screens.
+Product pages distinguish available products, invited tests, and concepts in development. Visual studies are labeled separately from app screens.
 
 ## Public documentation
 
@@ -36,11 +36,4 @@ The main repositories and master documents remain under **ufodia**. This account
 
 **Nopecube LLC** · [nopecube.com](https://nopecube.com/) · [hello@nopecube.com](mailto:hello@nopecube.com)
 
-<details>
-<summary>Türkçe</summary>
-
-Nopecube; gündelik hayattaki sorulardan yola çıkan, araştırma, tasarım ve yazılımı bir araya getiren bağımsız bir yaratıcı teknoloji atölyesidir.
-
-Ürünleri [nopecube.com](https://nopecube.com/) üzerinden inceleyebilir, kullanım, gizlilik ve destek belgelerini [belge deposunda](https://github.com/nopecube/documentation) bulabilirsin. Ana depolar ve ana belgeler ufodia hesabında kalır; burada seçilmiş public kopyalar yayımlanır.
-
-</details>
+Business correspondence: Dover, Delaware, United States.
